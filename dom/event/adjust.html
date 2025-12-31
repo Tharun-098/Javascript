@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insert Adjacent html,element,text</title>
+</head>
+<body>
+    <div class="first">Hey I am First element</div>
+    <span>Hello</span>
+    <!-- <button onclick="hello()">click</button> -->
+    <script>
+        let a=document.body.getElementsByClassName("first")[0]
+        //insert html element at the end
+        a.insertAdjacentHTML("beforeend",'<div class="beforeend">beforeend</div>')
+        //insert html after the element
+        a.insertAdjacentHTML("afterend",'<div class="aftereend">afterend</div>')
+        //insert html element before the element
+        a.insertAdjacentHTML("beforebegin",'<div class="beforebegin">beforebegin</div>')
+        //insert html element at the beginning
+        a.insertAdjacentHTML("afterbegin",'<div class="afterbegin">afterbegin</div>')
+
+        // function hello(){
+        //     let b=document.getElementsByTagName("span")[0]
+        // a.insertAdjacentElement("beforebegin",b)
+        // }
+
+        //remove() removes the node
+        let b=document.body.getElementsByClassName("beforeend")[0]
+        //b.remove
+    </script>
+</body>
+</html>

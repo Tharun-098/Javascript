@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute</title>
+</head>
+<body>
+    <div class="first" id="one" data-game="Pubg" data-player="junior_tharun">
+        I am First conntainer
+    </div>
+    <script>
+        //hasAttribute checks the attributes is there or not
+        let a=document.getElementById("one").hasAttribute("class")
+        console.log(a)
+        
+        //getAttribute is for print or get the value of given attribute
+        let b=document.getElementById("one").getAttribute("class")
+        console.log(b)
+       //var is not used in this case (console.log(b.hasAttribute("class"))) only use in document.getElementById("one") assigned var
+       
+       //setAttribute sets the attribute and its value of elements
+       let c=document.body.firstElementChild.setAttribute("style","color:red")
+       console.log(document.body.firstElementChild.outerHTML)
+       
+       //removeAttribute removes the attribute
+       let d=document.getElementById("one").removeAttribute("class")
+       
+       //.attributes shows the list of attributes used
+       console.log(document.getElementById("one").attributes)
+       
+       //if you want to create custom attribute use (data-given name:"value")
+       console.log(document.getElementById("one").dataset)//you want to print custom attribute use dataset 
+       console.log(document.getElementById("one").dataset.game)//you want to print particular custom attribute use dataset.attribute-name
+       console.log(document.getElementById("one").dataset.player)//similar to above
+    </script>
+</body>
+</html>

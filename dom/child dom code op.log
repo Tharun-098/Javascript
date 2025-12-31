@@ -1,0 +1,3 @@
+javascript.js:1 #textassignedSlot: nullbaseURI: "http://127.0.0.1:5500/dom/index.html"childNodes: NodeList []data: "\n    "firstChild: nullisConnected: truelastChild: nulllength: 5nextElementSibling: pnextSibling: commentnodeName: "#text"nodeType: 3nodeValue: "\n    "ownerDocument: documentparentElement: bodyparentNode: bodypreviousElementSibling: nullpreviousSibling: nulltextContent: "\n    "wholeText: "\n    "[[Prototype]]: Text
+javascript.js:2 <script src=​"javascript.js">​</script>​
+javascript.js:3 NodeList(12) [text, comment, text, p, comment, text, span, comment, text, div, text, script]

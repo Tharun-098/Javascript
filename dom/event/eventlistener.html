@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListener</title>
+</head>
+<body>
+    <div>
+        <button id="btn">Click me</button>
+    </div>
+    <script>
+        var a=document.getElementById("btn")
+        //let x=function(e){//e is the event object
+        //    alert("helloworld1")
+          //  console.log(e)
+        //}        
+        let y=function(e){
+            alert("helloworld2")
+            console.log(e)
+            console.log(e.target)
+            console.log(e.clientX,e.clientY)
+        }
+        //let z=function(e){
+        //    console.log("mitta so")
+        //}
+        //a.addEventListener('click',x)  //addeventlistener add event handler to the element
+        a.addEventListener('click',y)
+        //a.addEventListener('click',z)  //add multiple event to same element
+        //let b=prompt("enter the number")
+        //if(b=="2"){
+          // a.removeEventListener('click',x) //removeeventlistener removes the event handler
+        //}
+    </script>
+</body>
+</html>

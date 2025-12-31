@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+</head>
+<body>
+      <p><a href="https://wwww.youtube.com/" target="_self" rel="nofollow" hreflang="en-us" type="text/html" id="w3r">w3resource</a></p>
+      <button onclick="getAttributes()">Click her to get attribute values</button>
+    <script>
+        function getAttributes(){
+          let a=document.body.firstElementChild
+          let b=a.firstChild
+          console.log(b.href,b.hreflang,b.type,b.id,b.target)
+        }
+     </script>
+</body>
+</html>

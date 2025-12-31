@@ -1,0 +1,18 @@
+//there are two properties of errors:name and message
+
+try{
+    var age=prompt("enter your age:")
+    age=Number.parseInt(age)
+    if(age>180){
+        throw new Error("invalid age")
+        
+    }
+   // console.log(rahul)
+   //throw new Error("rahul is not defined and error");    //new customized error will create by throw new error() whatever error type you want use in eeror in new (tyoe of error)
+}
+catch(error){
+    console.log(error.message) //message about error
+    console.log(error.name)   //what type of error like syntax error,reference error
+    console.log(error.stack)  //combination of above two 
+}
+console.log("running")

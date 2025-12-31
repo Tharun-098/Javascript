@@ -1,0 +1,12 @@
+$0
+<ntp-logo id=​"logo" single-colored>​…​</ntp-logo>​flex
+$1
+undefined
+$0
+<div id=​"realboxContainer">​…​</div>​flex
+$1
+<ntp-logo id=​"logo" single-colored>​…​</ntp-logo>​flex
+$0.childNodes
+NodeList [text]0: textlength: 1[[Prototype]]: NodeList
+$0.childNodes
+NodeList(14) [text, iframe#backgroundImage, text, ntp-app, text, script, text, link, text, link, text, link, text, script]

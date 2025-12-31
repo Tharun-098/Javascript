@@ -1,0 +1,11 @@
+table.js:2 table.table
+table.js:3 HTMLCollection(4) [tr, tr, tr, tr]
+table.js:4 caption
+table.js:5 thead
+table.js:6 tr
+table.js:7 HTMLCollection [tbody]
+table.js:10 2
+$0.cells
+HTMLCollection(4) [th, td, td, td]
+$0.rows
+HTMLCollection(3) [tr, tr, tr]

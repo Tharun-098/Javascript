@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>classname classlist</title>
+    <style>
+        .red{
+            color: white;
+            background-color: red;
+        }
+        .yellow{
+            background-color: yellow;
+            color: orangered;
+        }
+        .text-dark{
+            color:blueviolet
+        }
+    </style>
+</head>
+<body>
+    <div id="one" class="">
+        <span>Hello world</span>
+    </div>
+    <script>
+        var a=document.body.getElementsByTagName("div")[0]
+        a.className="red text-dark"//className method is used to change the class name of element
+        console.log(a.classList)//classList to print the list of classes used in the element
+        a.classList.add("yellow")//add() method adds the classname
+        a.classList.remove("text-dark")//remove() remove the class name
+        console.log(a.classList.toggle("red"))//toggle() if class name is not exist and then adds and return true
+        //if it is false removes the classname and returns false
+    </script>
+</body>
+</html>

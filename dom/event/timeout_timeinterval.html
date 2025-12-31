@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>set timeout set timeinterval</title>
+</head>
+<body>
+    <div>HelloWorld</div>
+    <script>
+    //     let a=setTimeout(function(){   //settimeout sets the time delay
+    //         alert("hey Siri")
+    //     },1000
+    // )
+    // let b=prompt("run the settimeout:")
+    // if(b=="n"){
+    // clearTimeout(a)    //cleartimeout removes the settimeout function
+    // }
+    let sum=(a,b)=>{
+        let c=document.body.getElementsByTagName("div")[0]
+        c.append(" ",a+b)
+    }
+    setTimeout(sum,5000,3,5)
+
+    let a=setInterval(() => {
+        alert("hey")    //setinterval set the time gap to execution of js file again and again
+    }, 4000);
+    clearInterval(a)  //stops the setinterval
+    </script>
+</body>
+</html>

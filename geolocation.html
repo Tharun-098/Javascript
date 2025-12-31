@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//         navigator.geolocation.getCurrentPosition(position => {
+//   console.log("Latitude:", position.coords.latitude);
+//   console.log("Longitude:", position.coords.longitude);
+//   console.log("Accuracy:", position.coords.accuracy, "meters");
+// }, error => {
+//   console.error(error.message);
+// });
+
+// //Watch Position (Track location continuously):
+
+// const watchId = navigator.geolocation.watchPosition(pos => {
+//   console.log(pos.coords.latitude, pos.coords.longitude);
+// });
+
+// // Stop watching
+// navigator.geolocation.clearWatch(watchId);
+// window.addEventListener("deviceorientation", event => {
+//   console.log("Alpha:", event.alpha);
+//   console.log("Beta:", event.beta);
+//   console.log("Gamma:", event.gamma);
+// });
+window.addEventListener("devicemotion", event => {
+  console.log("Acceleration X:", event.acceleration.x);
+  console.log("Rotation rate:", event.rotationRate.alpha);
+});
+
+    </script>
+</body>
+</html>

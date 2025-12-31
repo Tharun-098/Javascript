@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InnerHtml</title>
+</head>
+<body>
+    <span id="id">Hi I am Tharun</span>  <!-- <span id="id" hidden>Hi I am Tharun</span>   -->
+    <script>
+        //console.log gives the elements dom tree
+        let x=document.body.getElementsByTagName('span')[0]
+        console.log(x)
+        //console.dir gives the elements as object with properties and methods
+        let y=document.body.getElementsByTagName('span')[0]
+        console.dir(y)
+
+        //tagname reads the element tag
+        console.log(document.body.firstElementChild.tagName)
+        console.log(document.body.firstChild.tagName)//it will shows undefined because body next is only node there so result is undefined
+
+        //nodeneme gives the node as result such as text,comment,element
+        console.log(document.body.firstChild.nodeName)
+        console.log(document.body.firstElementChild.nodeName)
+
+        //innertHtml shows ths element inside the html tag as string
+        console.log(document.getElementById("id").innerHTML)
+        //document.getElementById("id").innerHTML="<i>Hey</i>"   //it will change the html exist content as new given content
+        // console.log(document.getElementById("id").innerHTML)
+
+        //outerhtml shows the tag+element inside the tag
+        console.log(document.getElementById("id").outerHTML)
+        // document.getElementById("id").outerHTML="<div>Title</div>"//it will change the html exist content as new given content
+        // console.log(document.body.getElementsByTagName("div")[0].outerHTML) 
+        //innerhtml only for element nodes for other type of nodes use data or nodevalue
+        
+        //textcontent shows the content of the body only text not tags
+        console.log(document.body.textContent)
+
+        //hidden property hides the content which tag will defines the hidden
+
+
+    </script>
+</body>
+</html>

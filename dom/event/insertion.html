@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Html Insertion</title>
+</head>
+<body>
+    i am the start(outer)
+    <div class="container">
+        <div class="fisrt">I am first element</div>
+    </div>
+    i am the end(outer)
+    <script>
+        var a=document.body.getElementsByTagName("div")[1] //it is a classical method
+        //a.innerHTML=a.innerHTML+"<h1>Hello</h1>"
+    
+        var div=document.createElement("div") 
+        div.innerHTML="<h1>Hello World</h1>"
+        //a.appendChild(div)   //similar to append  
+        //a.append(div)    //appends at the end of node
+        //a.prepend(div)   //appends at begginning end of node
+        //a.before(div)    //insert before the node
+        a.after(div)     //insert after the node
+        //a.replaceWith(div) //repalce new content with the given node
+    </script>
+</body>
+</html>

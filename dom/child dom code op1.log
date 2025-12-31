@@ -1,0 +1,3 @@
+javascript.js:1 <!--child2-->
+javascript.js:2 <script src=​"javascript.js">​</script>​
+javascript.js:3 NodeList(11) [comment, text, p, comment, text, span, comment, text, div, text, script]

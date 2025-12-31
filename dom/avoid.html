@@ -1,0 +1,40 @@
+<!DOCTYPE html><!--parent-->
+<html lang="en"><!--parent-->
+<head><!--child1-->
+    <meta charset="UTF-8"><!--it is a child of head(in this case head is parent) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--it is a child of head and also call sibling of child1-->
+    <title>Document</title><!--it is a child of head -->
+    <style>
+        body{
+            height: 100%;
+            width: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        ul{
+            display: flex;
+            list-style-type: none;
+            background-color: gray;
+            /* opacity: 0.6; it will work for js clr function*/
+            margin: 0;
+            padding: 10px;
+        }
+        li{
+            margin: 0 30px;
+        }
+    </style>
+</head>
+<body><!--  tharttv   -->
+<nav>
+    <ul>
+        <li>Home</li>
+        <li>About me</li>
+        <li>Favourite</li>
+    </ul>
+</nav>
+<div class="container">I am tharun</div>
+<script src="java.js"></script>
+</body>
+<!-- <script src="java.js"></script> -->
+ <!-- it will automatically added to body because js has auto correction -->
+</html>
